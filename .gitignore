@@ -32,3 +32,8 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Local CLI builds and puzzle inputs
+/bin/
+/inputs/*.txt
+.DS_Store
